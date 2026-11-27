@@ -1,0 +1,23 @@
+{
+  "TaskName": "odordetection",
+  "SamplingFrequency": 500.0,
+  "PowerLineFrequency": 60.0,
+  "SoftwareFilters": {
+    "NotchFilter": {
+      "Description": "FieldTrip bandstop notch filtering at 60 Hz and harmonics (58-62 Hz, 118-122 Hz, 178-182 Hz) applied per Sheriff et al. dataScript.m"
+    }
+  },
+  "iEEGReference": "Bipolar derivation between adjacent olfactory bulb intranasal macroelectrode contacts",
+  "RecordingDuration": 885.76,
+  "RecordingType": "continuous",
+  "EEGChannelCount": 0,
+  "ECOGChannelCount": 0,
+  "SEEGChannelCount": 1,
+  "DBSChannelCount": 0,
+  "MiscChannelCount": 1,
+  "TaskDescription": "Olfactory odor detection task: cued sniffs of odorized vs clean air; events mark odor_sniff and air_sniff onsets (samples @ 500 Hz -> s).",
+  "InstitutionName": "Northwestern University Feinberg School of Medicine / Northwestern Memorial Hospital",
+  "iEEGPlacementScheme": "Non-invasive intranasal macroelectrode placed adjacent to the human olfactory bulb via anterior nasal cavity (Sheriff et al., Sci Adv 2026)",
+  "iEEGElectrodeGroups": "OB01: proximal olfactory bulb intranasal macroelectrode derivation; RESP: nasal airflow respiration thermistor",
+  "ElectricalStimulation": false
+}

@@ -1,0 +1,3 @@
+name	type	units	low_cutoff	high_cutoff	sampling_frequency	status	status_description
+OB01	SEEG	uV	n/a	n/a	500	good	n/a
+RESP	RESP	uV	n/a	n/a	500	good	n/a

@@ -1,0 +1,18 @@
+{
+  "species": {
+    "Description": "Binomial species name"
+  },
+  "olfactory_group": {
+    "Description": "Olfactory clinical group",
+    "Levels": {
+      "normosmic": "Normosmic control participant",
+      "anosmic": "Anosmic participant"
+    }
+  },
+  "sex": {
+    "Description": "Biological sex (not shared in source dataset)"
+  },
+  "age": {
+    "Description": "Participant age (not shared in source dataset)"
+  }
+}

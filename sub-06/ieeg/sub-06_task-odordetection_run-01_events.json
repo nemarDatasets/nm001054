@@ -1,0 +1,13 @@
+{
+  "onset": {
+    "Description": "Event onset in seconds relative to recording start (converted from 1-based MATLAB sample indices at 500 Hz)",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Event duration (point event)",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Experimental event category (odor_sniff, air_sniff, odor_cue, visual_cue, image_onset, intentional_air_sniff, passive_inhale, hard_second_sniff)"
+  }
+}
