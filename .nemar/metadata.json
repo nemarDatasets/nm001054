@@ -1,0 +1,147 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Sheriff, Andrew": {
+      "orcid": "0000-0003-0434-7522"
+    },
+    "Omidbeigi, Mahmoud": {},
+    "Lane, Gregory": {
+      "orcid": "0000-0003-3101-0722",
+      "affiliations": [
+        {
+          "name": "Northwestern University - Chicago"
+        }
+      ]
+    },
+    "Yang, Qiaohan": {
+      "orcid": "0000-0002-9060-5825"
+    },
+    "Zhou, Guangyu": {
+      "orcid": "0000-0003-0897-6465",
+      "affiliations": [
+        {
+          "name": "Department of Neurology, Northwestern University Feinberg School of Medicine, Chicago, IL, USA."
+        }
+      ]
+    },
+    "Dede, Adam": {
+      "orcid": "0000-0002-3619-4631"
+    },
+    "Arriaga, Naelly": {},
+    "Sagar, Vivek": {
+      "orcid": "0000-0003-1301-2687",
+      "affiliations": [
+        {
+          "name": "Dartmouth College",
+          "identifier": "https://ror.org/049s0rh22",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Holubecki, Ania": {
+      "orcid": "0009-0002-6394-5856",
+      "affiliations": [
+        {
+          "name": "Department of Neurology, Northwestern University Feinberg School of Medicine, Chicago, IL, USA."
+        }
+      ]
+    },
+    "Braga, Rodrigo M.": {
+      "orcid": "0000-0003-2671-7096",
+      "affiliations": [
+        {
+          "name": "Northwestern University - Chicago"
+        }
+      ]
+    },
+    "Kay, Leslie": {
+      "orcid": "0000-0003-3049-477X",
+      "affiliations": [
+        {
+          "name": "University of Chicago",
+          "identifier": "https://ror.org/024mw5h28",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Tan, Bruce K.": {
+      "orcid": "0000-0001-9210-5050",
+      "affiliations": [
+        {
+          "name": "Department of Otolaryngology—Head and Neck Surgery, Northwestern University Feinberg School of Medicine, Chicago, IL, USA."
+        }
+      ]
+    },
+    "zelano, christina": {
+      "orcid": "0000-0002-7917-4147"
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.18791231",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1126/sciadv.aee1002",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001054",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001054",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Theta oscillations are an organizational unit of odor processing in the olfactory bulb data and code",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "ieeg"
+  ],
+  "resource_type_specific": "iEEG Dataset",
+  "sizes": [
+    "84.38 MB (65 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".tsv",
+    ".vhdr",
+    ".vmrk",
+    ".yml"
+  ],
+  "description": "A BIDS-formatted intracranial EEG (iEEG) dataset of human olfactory bulb recordings, released with code, supporting the finding that theta oscillations are an organizational unit of odor processing in the olfactory bulb. The data accompany a Science Advances article and were originally deposited on Zenodo.",
+  "keywords": [
+    {
+      "term": "iEEG"
+    },
+    {
+      "term": "olfactory bulb"
+    },
+    {
+      "term": "theta oscillations"
+    },
+    {
+      "term": "odor processing"
+    },
+    {
+      "term": "Olfactory Bulb",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D009830"
+    },
+    {
+      "term": "Theta Rhythm",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D013826"
+    }
+  ],
+  "source_hash": "d3498f448af7a5f49933de1dae4e3d2521120417b43427c8435620ca4ac54fc2"
+}
