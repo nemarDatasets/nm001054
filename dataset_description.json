@@ -26,11 +26,11 @@
   "EthicsApprovals": [
     "The study was conducted according to the principles of the Declaration of Helsinki and the Belmont Report. This study was approved by the Northwestern Institutional Review Board under protocol number STU00218720. (europepmc:PMC13330860 (doi:10.1126/sciadv.aee1002))"
   ],
-  "Version": "1.0.0",
+  "Version": "1.0.1",
   "SourceDatasets": [
     {
       "URL": "https://zenodo.org/records/18791231",
-      "DOI": "doi:10.5281/zenodo.18791231"
+      "DOI": "10.5281/zenodo.18791231"
     }
   ],
   "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."

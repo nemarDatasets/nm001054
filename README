@@ -2,6 +2,11 @@
 
 BIDS-formatted IEEG dataset prepared for open release on NEMAR under **CC-BY-4.0**.
 
+
+## Citation and contact
+
+Sheriff, Andrew, Omidbeigi, Mahmoud, Lane, Gregory, Yang, Qiaohan, Zhou, Guangyu, Dede, Adam, Arriaga, Naelly, Sagar, Vivek, Holubecki, Ania, Braga, Rodrigo M., Kay, Leslie, Tan, Bruce K., zelano, christina. "Theta oscillations are an organizational unit of odor processing in the olfactory bulb data and code". https://zenodo.org/records/18791231. This deposit is a signal-identical BIDS conversion of that release.
+
 ## Source & Attribution
 
 - **Source URL:** https://zenodo.org/records/18791231
@@ -11,3 +16,12 @@ BIDS-formatted IEEG dataset prepared for open release on NEMAR under **CC-BY-4.0
 ## Ethics Approval
 
 > The study was conducted according to the principles of the Declaration of Helsinki and the Belmont Report. This study was approved by the Northwestern Institutional Review Board under protocol number STU00218720. (europepmc:PMC13330860 (doi:10.1126/sciadv.aee1002))
+
+## Licence and ethics status (2026-12-02)
+
+- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Ethics approvals recorded in dataset_description.json: The study was conducted according to the principles of the Declaration of Helsinki and the Belmont Report. This study was approved by the Northwestern Institutional Review Board under protocol number STU00218720. (europepmc:PMC13330860 (doi:10.1126/sciadv.aee1002)).
+
+## At a glance
+
+- 7 participant(s); task(s): imagecue, intentionalsniff, odorcue, odordetection, odordiscrimination, passiveinhale (conversion is signal-identical; details in Conversion below).
