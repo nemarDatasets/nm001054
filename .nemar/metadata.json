@@ -2,7 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Theta oscillations are an organizational unit of odor processing in the olfactory bulb data and code",
-  "description": "Human olfactory bulb electrophysiology recorded with a non-invasive intranasal macroelectrode placed adjacent to the olfactory bulb, together with concurrent nasal airflow respiration. Data come from 7 participants (6 normosmic, 1 anosmic) who completed olfactory and respiration tasks including cued odor sniffing, odor detection and discrimination, intentional sniffing, and passive inhalation. The dataset supports study of theta oscillations as an organizational unit of odor processing and is provided in BIDS iEEG format.",
+  "description": "Human olfactory bulb electrophysiology recorded with a non-invasive intranasal macroelectrode placed adjacent to the olfactory bulb, together with concurrent nasal airflow respiration. Data come from seven participants (six normosmic, one anosmic) performing cued and spontaneous olfactory and respiration tasks, including odor detection, discrimination, intentional sniffing, and passive inhalation. The dataset supports investigation of theta oscillations as an organizational unit of odor processing in the human olfactory bulb.",
+  "methods_description": "Olfactory bulb signals were recorded with an intranasal macroelectrode, and nasal airflow was recorded with a thermistor. Both were sampled at 500 Hz, with 60 Hz and harmonic notch filtering applied. Reference schemes were bipolar, mastoid, Cz, or single-contact, depending on the recording. Participants completed up to six tasks: image cue, intentional sniff, odor cue, odor detection, odor discrimination, and passive inhalation. Data were converted to BIDS iEEG with BrainVision files.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -103,9 +104,6 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D012119"
     },
     {
-      "term": "odor processing"
-    },
-    {
       "term": "Anosmia",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D000086582"
@@ -144,11 +142,11 @@
   "formats": [
     ".eeg",
     ".json",
+    ".md",
     ".tsv",
     ".vhdr",
     ".vmrk",
     ".yml"
   ],
-  "methods_description": "Olfactory bulb signals were recorded at 500 Hz with an intranasal macroelectrode (channel OB01), and nasal airflow was recorded with a thermistor (channel RESP). Recordings were converted to continuous BrainVision files without altering signal samples. The source 60 Hz and harmonic notch filtering was preserved, and the reference scheme was documented per recording. Events mark task cues and sniff or inhalation onsets.",
-  "source_hash": "efdf08eda75cc509a355d662f662925d576752007e0aff156ebf4820551d9b03"
+  "source_hash": "8c67ae29571e473e76ab5f927785ba9f4e2e862564a0aa58e9ac21a143793539"
 }
