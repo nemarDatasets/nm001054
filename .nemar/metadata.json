@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Theta oscillations are an organizational unit of odor processing in the olfactory bulb data and code",
-  "description": "Human olfactory bulb electrophysiology recorded with a non-invasive intranasal macroelectrode placed adjacent to the olfactory bulb, together with concurrent nasal airflow respiration. Data come from seven participants (six normosmic, one anosmic) performing cued and spontaneous olfactory and respiration tasks, including odor detection, discrimination, intentional sniffing, and passive inhalation. The dataset supports investigation of theta oscillations as an organizational unit of odor processing in the human olfactory bulb.",
-  "methods_description": "Olfactory bulb signals were recorded with an intranasal macroelectrode, and nasal airflow was recorded with a thermistor. Both were sampled at 500 Hz, with 60 Hz and harmonic notch filtering applied. Reference schemes were bipolar, mastoid, Cz, or single-contact, depending on the recording. Participants completed up to six tasks: image cue, intentional sniff, odor cue, odor detection, odor discrimination, and passive inhalation. Data were converted to BIDS iEEG with BrainVision files.",
+  "description": "Human olfactory bulb electrophysiology recorded with a non-invasive intranasal macroelectrode placed adjacent to the olfactory bulb, together with concurrent nasal airflow respiration. Data come from 7 participants (6 normosmic, 1 anosmic) performing up to six olfactory and respiration tasks, including cued odor sniffing, odor detection and discrimination, intentional sniffing, and passive inhalation. The dataset supports investigation of theta oscillations as an organizational unit of odor processing in the human olfactory bulb.",
+  "methods_description": "Olfactory bulb signals were recorded with an intranasal macroelectrode (channel OB01), and nasal airflow was recorded with a thermistor (channel RESP). Both were sampled at 500 Hz and stored as continuous BrainVision files. Source 60 Hz and harmonic notch filtering was preserved, and the reference scheme (bipolar, mastoid, Cz, or single-contact) is documented per recording.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -107,6 +107,9 @@
       "term": "Anosmia",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D000086582"
+    },
+    {
+      "term": "sniffing"
     }
   ],
   "related_identifiers": [
