@@ -1,6 +1,10 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Theta oscillations are an organizational unit of odor processing in the olfactory bulb data and code",
+  "description": "Intracranial EEG recordings from the human olfactory bulb in 7 participants performing olfactory and cue-related tasks, including odor detection, odor discrimination, intentional sniffing, passive inhalation, and odor and image cues. The dataset and code support a study showing that theta oscillations are an organizational unit of odor processing in the olfactory bulb. It is a signal-identical BIDS conversion of a Zenodo release.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Sheriff, Andrew": {
       "orcid": "0000-0003-0434-7522"
@@ -77,6 +81,29 @@
       "orcid": "0000-0002-7917-4147"
     }
   },
+  "keywords": [
+    {
+      "term": "iEEG"
+    },
+    {
+      "term": "olfactory bulb"
+    },
+    {
+      "term": "theta oscillations"
+    },
+    {
+      "term": "odor processing"
+    },
+    {
+      "term": "Olfaction Disorders",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000857"
+    },
+    {
+      "term": "sniffing"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.18791231",
@@ -99,14 +126,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Theta oscillations are an organizational unit of odor processing in the olfactory bulb data and code",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "iEEG Dataset",
   "modalities": [
     "ieeg"
   ],
-  "resource_type_specific": "iEEG Dataset",
   "sizes": [
     "84.38 MB (65 files)"
   ],
@@ -118,30 +142,5 @@
     ".vmrk",
     ".yml"
   ],
-  "description": "A BIDS-formatted intracranial EEG (iEEG) dataset of human olfactory bulb recordings, released with code, supporting the finding that theta oscillations are an organizational unit of odor processing in the olfactory bulb. The data accompany a Science Advances article and were originally deposited on Zenodo.",
-  "keywords": [
-    {
-      "term": "iEEG"
-    },
-    {
-      "term": "olfactory bulb"
-    },
-    {
-      "term": "theta oscillations"
-    },
-    {
-      "term": "odor processing"
-    },
-    {
-      "term": "Olfactory Bulb",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D009830"
-    },
-    {
-      "term": "Theta Rhythm",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D013826"
-    }
-  ],
-  "source_hash": "d3498f448af7a5f49933de1dae4e3d2521120417b43427c8435620ca4ac54fc2"
+  "source_hash": "cdc548d19b4ea63e9d5d50a1a83154bd587087bc55d4c00af9feced7360d8e5f"
 }
